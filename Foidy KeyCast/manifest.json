@@ -1,0 +1,18 @@
+{
+  "id": "keycast",
+  "name": "Foidy KeyCast",
+  "icon": "icon.ico",
+  "version": "1.0.0",
+  "category": {
+    "ru": "Инструменты",
+    "en": "Tools"
+  },
+  "exe": "FoidyKeyCast.exe",
+  "description": {
+    "ru": "Стильный минималистичный оверлей нажатий клавиш, модификаторов и кликов мыши для записи видео и стримов с автоскрытием паролей",
+    "en": "Minimalist on-screen keystroke, modifier, and mouse click overlay for tutorials and streams with automatic password field hiding"
+  },
+  "author": "foidy",
+  "min_hub_version": "1.0.0",
+  "url": "https://foidy.github.io/foidyhub/keycast"
+}
