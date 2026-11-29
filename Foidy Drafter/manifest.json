@@ -1,5 +1,5 @@
 {
-  "id": "draftlol",
+  "id": "drafter",
   "name": "Foidy Drafter",
   "icon": "icon.ico",
   "version": "1.0.0",
@@ -10,12 +10,12 @@
   "exe": "FoidyDrafter.exe",
   "github_repo": "foidy/drafter",
   "install_type": "installer",
-  "installer_asset": "Setup.exe",
+  "installer_asset": "FoidyDrafterSetup.exe",
   "description": {
     "ru": "Симулятор и анализатор драфтов League of Legends с рекомендациями пиков, банов и разбором составов",
     "en": "League of Legends draft simulator and analyzer with pick recommendations, bans, and comp analysis"
   },
   "author": "foidy",
   "min_hub_version": "1.0.0",
-  "url": "https://github.com/foidy/drafter"
+  "url": "https://foidytech.vercel.app/drafter"
 }
